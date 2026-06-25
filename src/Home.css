@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    background-color: #CDC7E3;
+    padding: 2px 2px;
+}
+
+.icons {
+    height: 23px;
+    width: 23px;
+    align-items: center;
+}
+
+.navbar {
+    /* position: relative; */
+    display: flex;
+    align-items: center;
+    background-color: #fff0ff;
+    /*#f0f0ef */
+    padding: 25px 10px;
+}
+
+.logo {
+    height: 65px;
+    width: auto;
+    margin-left: 70px;
+}
+
+.nav-links {
+    margin: 0 auto;
+    justify-content: center;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 70px;
+}
+
+.nav-icons-img {
+    height: 22px;
+    width: 22px;
+    cursor: pointer;
+
+}
+
+.hero {
+    width: 100%;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 700px;
+    overflow: hidden;
+}
+
+.banner-img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    z-index: 10;
+    color: #cdc7e3;
+    /* Change to black if banner is light */
+}
+
+.banner-tag {
+    color: #f6eaf3;
+    font-size: 20px !important;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: lighter !important;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.banner-title {
+    font-size: 69px;
+    line-height: 1.1;
+    font-family: Playfair Display !important;
+    color: #222;
+    margin-bottom: 25px;
+    font-weight: bolder;
+    /* font-size: 80px; */
+    letter-spacing: -1px;
+}
+
+.banner-description {
+    font-size: 22px;
+    color: #222;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    z-index: 10;
+    color: white;
+    /* Change to black if banner is light */
+}
+
+.banner-tag {
+    color: #f6eaf3;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.banner-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.shop-btn {
+    background: #f28ca3;
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /* font-weight: 600; */
+    cursor: pointer;
+}
+
+.shop-btn:hover {
+    transform: translateY(-2px);
+}
+
+.explore-btn {
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #222;
+}
